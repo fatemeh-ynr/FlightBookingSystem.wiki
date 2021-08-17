@@ -1,1 +1,1 @@
-Welcome to the FlightBookingSystem wiki!
+Welcome to FlightBooking project wiki!
